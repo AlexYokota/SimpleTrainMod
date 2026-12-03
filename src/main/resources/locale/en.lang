@@ -1,0 +1,15 @@
+[item]
+locomotive=Train Locomotive
+cargowagon=Cargo Wagon
+passengerwagon=Passenger Wagon
+
+[itemtooltip]
+locomotive=Place on minecart tracks and configure it with wagons to build a train.
+locomotivetip=Right-click in your inventory to choose which wagons this locomotive pulls.
+cargowagon=Add to a Locomotive's slots to add a cargo wagon to the train with it's own inventory.
+passengerwagon=Add to a Locomotive's slots to add a passenger wagon to the train that other people can hop on and off from.
+
+[mob]
+locomotive=Train Locomotive
+cargowagon=Cargo Wagon
+passengerwagon=Passenger Wagon
