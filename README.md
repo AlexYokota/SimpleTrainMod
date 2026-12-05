@@ -30,7 +30,6 @@ Minecart tracks in Necesse carry a single cart. Simple Train turns them into a r
 - **Passenger wagons.** Players interact with a wagon to board it and interact again to get off
 - **Wagons follow the locomotive.** Each wagon follows the path the locomotive actually drove, so a long train takes curves the way a real one does
 - **Configuration is kept.** The wagon setup is saved with the locomotive item, so when a locomotive is picked up again it keeps its wagons
-- **Safe by default.** Wagons cannot be hit or pushed, and the locomotive can only be damaged by players using tools and by explosions
 - **Craftable.** Locomotive, cargo wagon and passenger wagon are each crafted at an iron anvil
 - **Built for multiplayer.** Wagons are spawned and removed by the server, and their position is synced to every client
 
